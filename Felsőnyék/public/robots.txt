@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://felsonyek-furgedi-vadasztarsosag.web.app/sitemap.xml
